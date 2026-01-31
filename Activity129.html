@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>javascript class inheritance</h2>
+<P>use the "extends"keywordto inherit all methods grom another class.</P>
+<P>use the "super"method to call the parent's cunstructor function.</P>>
+<P id ="details"></P>
+<script>
+class car{
+    constructor(brand){
+        this.carname=brand;
+
+    }
+present(){
+    return'i have a'+this.carname;
+
+}
+}
+class models exrends cars{
+    constructor(brand,mod){
+    super(brand)     ;
+    this.model=mod;
+
+    }
+}
+show(){
+    return.thispresent()+'it is a'+this.model;
+
+}
+let my car = new model("ford","mustang");
+document.getElementsByid("details").innerhtml=mycar.show();
+
+</script>
+</body>
+</body>
+</html>
+</head>
+<body>
+    
+</body>
+</html>
